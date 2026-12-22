@@ -1,0 +1,9 @@
+class,description,n_proteins,pct_proteins,n_intra_pairs,pct_of_intra_pairs,pct_of_all_pairs
+cp,Cytoplasm,143,42.56,10153,66.79,18.04
+im,Inner membrane without signal sequence,77,22.92,2926,19.25,5.2
+pp,Periplasm,52,15.48,1326,8.72,2.36
+imU,"Inner membrane, uncleavable signal sequence",35,10.42,595,3.91,1.06
+om,Outer membrane,20,5.95,190,1.25,0.34
+omL,Outer membrane lipoprotein,5,1.49,10,0.07,0.02
+imL,Inner membrane lipoprotein,2,0.6,1,0.01,0.0
+imS,"Inner membrane, cleavable signal sequence",2,0.6,1,0.01,0.0

@@ -1,0 +1,7 @@
+statistic,label,observed,null_mean,null_sd,null_ci95_low,null_ci95_high,null_max,z_vs_null,n_exceedances,p_value
+delta_mean_micro,Delta media globale (micro),1.8685,0.0009,0.0908,-0.1641,0.1764,0.2942,20.56,0,9.999000099990002e-05
+delta_median_micro,Delta mediana globale (micro),1.8071,-0.0,0.0545,-0.1026,0.1087,0.2133,33.18,0,9.999000099990002e-05
+delta_macro_all8,Delta macro (tutte 8 classi),1.0009,-0.001,0.2329,-0.4362,0.4098,0.7923,4.3,0,9.999000099990002e-05
+delta_macro_major5,"Delta macro (5 classi principali, n>=20)",1.6337,0.0002,0.049,-0.1156,0.0865,0.1781,33.34,0,9.999000099990002e-05
+anosim_R,ANOSIM R,0.7799,0.0003,0.0212,-0.0398,0.0429,0.0765,36.8,0,9.999000099990002e-05
+permanova_F,PERMANOVA pseudo-F,67.5249,1.0148,0.5576,0.5174,2.1953,6.3448,119.28,0,9.999000099990002e-05

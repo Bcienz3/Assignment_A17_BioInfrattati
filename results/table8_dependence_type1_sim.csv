@@ -1,0 +1,4 @@
+method,type1_two_sided_05,type1_two_sided_01,type1_one_sided_05
+Naive pair-level Welch t-test,0.732,0.642,0.3975
+Naive pair-level Mann-Whitney U,0.616,0.498,0.33
+Protein-level permutation test (valid),0.0485,0.0085,0.0445

@@ -2,7 +2,7 @@
 
 **Corso:** Strumenti Formali per la Bioinformatica — A.A. 2026/2027  
 **Traccia:** `A17` — Geometria dei compartimenti batterici  
-**Repository:** [https://github.com/Bcienz3/Assignment_A17_BioInfrattati](https://github.com/Bcienz3/Assignment_A17_BioInfrattati)
+
 
 ### Gruppo di lavoro
 
